@@ -17,3 +17,4 @@ scsh
 stk
 sxm
 umbscheme
+wile

@@ -19,7 +19,7 @@ Schelog has been tested successfully on the following
 Scheme dialects:
 
 Racket, Bigloo, Gambit, Guile, MIT Scheme, MzScheme, Petite
-Chez Scheme, Pocket Scheme, SCM, and STk.
+Chez Scheme, Pocket Scheme, SCM, STk, and Wile.
 
 .*
 
